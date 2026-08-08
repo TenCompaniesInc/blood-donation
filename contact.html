@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Uganda Blood Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-banner">
+    🩸 Emergency? Blood needed urgently? <a href="emergency.html">Submit an emergency request</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html">Find Donor</a></li>
+        <li><a href="donation-info.html">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span class="current">Contact Us</span></div>
+      <h1>Get in Touch</h1>
+      <p style="color:var(--color-text-muted); max-width:700px">Questions, partnerships, or feedback — we would love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <form class="form-wrap" style="margin:0" onsubmit="event.preventDefault(); alert('Message sent! We will reply within 24 hours.');">
+          <h2>Send Us a Message</h2>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="c-name">Name <span class="required">*</span></label>
+              <input type="text" id="c-name" required>
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email <span class="required">*</span></label>
+              <input type="email" id="c-email" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="c-phone">Phone</label>
+            <input type="tel" id="c-phone" placeholder="+256 700 000 000">
+          </div>
+          <div class="form-group">
+            <label for="c-subject">Subject <span class="required">*</span></label>
+            <select id="c-subject" required>
+              <option value="">Select</option>
+              <option>General Inquiry</option>
+              <option>Hospital Partnership</option>
+              <option>Media / Press</option>
+              <option>Report an Issue</option>
+              <option>Volunteer Opportunity</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="c-message">Message <span class="required">*</span></label>
+            <textarea id="c-message" required placeholder="How can we help?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Send Message</button>
+        </form>
+
+        <div>
+          <h2>Contact Info</h2>
+          <div class="card" style="margin-bottom:1rem">
+            <h3>📞 Phone</h3>
+            <p><strong>24/7 Emergency Hotline:</strong> <a href="tel:+256800100200">0800 100 200</a> (toll-free)</p>
+            <p><strong>General Office:</strong> +256 414 123 456</p>
+          </div>
+          <div class="card" style="margin-bottom:1rem">
+            <h3> Email</h3>
+            <p><strong>General:</strong> <a href="mailto:info@ugandabloodlink.org">info@ugandabloodlink.org</a></p>
+            <p><strong>Partnerships:</strong> <a href="mailto:partners@ugandabloodlink.org">partners@ugandabloodlink.org</a></p>
+            <p><strong>Media:</strong> <a href="mailto:media@ugandabloodlink.org">media@ugandabloodlink.org</a></p>
+          </div>
+          <div class="card" style="margin-bottom:1rem">
+            <h3>Office</h3>
+            <p>Victoria University Kampala<br>Jinja Road, Kampala, Uganda<br>P.O. Box 30866</p>
+          </div>
+          <div class="card">
+            <h3>Social Media</h3>
+            <p>
+              <a href="#" onclick="return false;">Twitter/X</a> ·
+              <a href="#" onclick="return false;">Facebook</a> ·
+              <a href="#" onclick="return false;">Instagram</a> ·
+              <a href="#" onclick="return false;">LinkedIn</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="grid-2" style="align-items:center">
+        <div>
+          <h2>Community Partnerships</h2>
+          <p>Uganda Blood Link works closely with the Uganda People's Defence Forces (UPDF), whose personnel are among our most consistent voluntary donors. Together we run scheduled blood drives at military bases and mobilize rapid response teams during regional emergencies.</p>
+          <p>If your organization — school, church, workplace, or unit — would like to host a blood drive, please <a href="#" onclick="return false;">reach out to our partnerships team</a>.</p>
+        </div>
+        <div>
+          <img src="images/updf.jpeg" alt="Uganda People's Defence Forces — community partnership" class="side-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Find Us</h2>
+      <div class="map-placeholder">Victoria University Kampala, Jinja Road</div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="find-donor.html">Find Donor</a></li><li><a href="donation-info.html">Donation Info</a></li></ul></div>
+        <div class="footer-col"><h4>Account</h4><ul><li><a href="register.html">Register</a></li><li><a href="login.html">Login</a></li><li><a href="profile.html">My Profile</a></li><li><a href="dashboard.html">Admin</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="faqs.html">Help / FAQs</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="documentation.html">Project Docs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)</div>
+    </div>
+  </footer>
+
+</body>
+</html>

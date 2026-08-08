@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Documentation — Uganda Blood Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-banner">
+    🩸 Emergency? Blood needed urgently? <a href="emergency.html">Submit an emergency request</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html">Find Donor</a></li>
+        <li><a href="donation-info.html">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span class="current">Project Documentation</span></div>
+      <h1>Project Documentation</h1>
+      <p style="color:var(--color-text-muted); max-width:800px">Revised Content Inventory and Information Architecture for the Uganda Blood Link platform — Group 1, Internet Technology and Web Design (1302 ST), Coursework 2.</p>
+    </div>
+  </section>
+
+  <!-- 1. Societal Problem -->
+  <section class="section">
+    <div class="container">
+      <h2>1. Societal Problem Brief</h2>
+      <p><strong>Problem.</strong> Many hospitals and patients in Uganda struggle to find blood donors during emergencies. Blood banks often run short of certain blood groups, while many willing donors do not know when or where they are needed. Communication is usually done through phone calls and social media, which is slow and unreliable. Blood transfusion is essential for treating severe anemia, trauma, surgery patients, and mothers with obstetric hemorrhage — yet many still die or face critical delays because hospitals cannot quickly locate the right blood type when needed.</p>
+      <p><strong>Proposed Website Solution.</strong> Develop an Online Blood Donation Management System that connects blood donors, hospitals, and patients. The website allows donors to register, hospitals to request blood, and patients or their families to search for available donors by blood group and location.</p>
+    </div>
+  </section>
+
+  <!-- 2. Revised Content Inventory -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2>2. Revised Content Inventory</h2>
+      <p style="color:var(--color-text-muted); max-width:800px">This revision addresses feedback from Coursework 1 by explicitly classifying <strong>Content Themes</strong> (the overarching subject matter or purpose of each page) and <strong>Content Formats</strong> (the specific media types used — text, image, form, video, button, etc.).</p>
+
+      <div class="table-wrap">
+        <table class="inventory-table">
+          <thead>
+            <tr>
+              <th style="width:14%">Page</th>
+              <th style="width:28%">Content Items</th>
+              <th style="width:24%">Content Theme</th>
+              <th style="width:34%">Content Formats</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Home</strong></td>
+              <td>Logo, navigation menu, welcome message, banner image, emergency request button, live stats, latest news, footer</td>
+              <td>Brand identity, orientation, and urgent call-to-action</td>
+              <td>Text (headings, paragraphs), Image (logo, hero graphic), Button (CTA), Icon, Navigation menu, Statistics counters, News cards, Footer links</td>
+            </tr>
+            <tr>
+              <td><strong>About Us</strong></td>
+              <td>Organization background, mission, vision, objectives, team members</td>
+              <td>Organizational credibility and trust-building</td>
+              <td>Text (paragraphs, lists), Image (team photos, icons), Team cards, Icon</td>
+            </tr>
+            <tr>
+              <td><strong>Register as Donor</strong></td>
+              <td>Registration form: names, DOB, gender, blood group, district, phone, email, password, consent</td>
+              <td>User acquisition and secure data collection</td>
+              <td>Interactive web form (text inputs, date picker, dropdowns, password fields, checkboxes), Button (Submit), Info alert, Validation text</td>
+            </tr>
+            <tr>
+              <td><strong>Login</strong></td>
+              <td>Email/phone field, password field, "remember me", forgot password link, register link</td>
+              <td>Authentication and access control</td>
+              <td>Interactive web form, Text input, Password input, Checkbox, Button (Log In), Text links</td>
+            </tr>
+            <tr>
+              <td><strong>Find Donor</strong></td>
+              <td>Search filters (blood group, district, hospital), donor results table with status badges</td>
+              <td>Search, discovery, and donor–hospital matching</td>
+              <td>Interactive web form (search filters), Dropdown inputs, Button (Search), Data table, Status badges, Text links (Request)</td>
+            </tr>
+            <tr>
+              <td><strong>Emergency Requests</strong></td>
+              <td>Urgency level, units needed, patient details, hospital details, contact info, hotline number</td>
+              <td>Urgent action and crisis response</td>
+              <td>Interactive web form, Dropdowns, Text inputs, Textarea, Button (Submit Emergency), Warning alert, Emergency banner, Phone link</td>
+            </tr>
+            <tr>
+              <td><strong>Blood Donation Information</strong></td>
+              <td>Eligibility criteria, donation process steps, compatibility chart, benefits, quick FAQs</td>
+              <td>Education and awareness</td>
+              <td>Text (headings, paragraphs, lists), Icon, Data table (compatibility chart), Numbered step cards, Expandable FAQ (details/summary), Button (CTA)</td>
+            </tr>
+            <tr>
+              <td><strong>News &amp; Events</strong></td>
+              <td>Campaign announcements, hospital news, donor stories, milestones, event listings</td>
+              <td>Community engagement and awareness updates</td>
+              <td>Text (headlines, body copy, meta), Image (article thumbnails), Article cards, Date meta, Button (Read more / Register)</td>
+            </tr>
+            <tr>
+              <td><strong>Contact Us</strong></td>
+              <td>Contact form, phone numbers, email addresses, physical address, social media links, map</td>
+              <td>Support and inbound communication</td>
+              <td>Interactive web form, Text inputs, Textarea, Button (Send), Contact info cards, Interactive map embed, Social media links</td>
+            </tr>
+            <tr>
+              <td><strong>Admin Dashboard</strong></td>
+              <td>Sidebar menu, stat cards, requests table, donors table, hospitals table, reports section</td>
+              <td>System management, oversight, and reporting</td>
+              <td>Text, Sidebar navigation, Statistic cards, Data tables, Status badges, Buttons (View / Action), Icon</td>
+            </tr>
+            <tr>
+              <td><strong>User Profile</strong></td>
+              <td>Personal info, blood group, availability toggle, donation history table, request matches</td>
+              <td>Personal data management and self-service</td>
+              <td>Text, Image (avatar), Data table (history), Status badges, Buttons (Mark Available / Unavailable / Edit / Log Out), Certificate download link</td>
+            </tr>
+            <tr>
+              <td><strong>Privacy Policy</strong></td>
+              <td>Data collection, use, sharing, security, user rights, cookies, retention, changes, contact</td>
+              <td>Legal compliance and user trust</td>
+              <td>Text (headings, structured paragraphs, lists), Text links (email, cross-page)</td>
+            </tr>
+            <tr>
+              <td><strong>Help / FAQs</strong></td>
+              <td>General FAQs, donor FAQs, patient FAQs, hospital FAQs, technical &amp; privacy FAQs</td>
+              <td>Self-service support</td>
+              <td>Text, Expandable FAQ items (details/summary interactive), Icon (+/−), Info alert, Text links, Phone link</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Information Architecture - Tree Diagram -->
+  <section class="section">
+    <div class="container">
+      <h2>3. Revised Information Architecture (Tree Diagram)</h2>
+      <p style="color:var(--color-text-muted); max-width:800px">This revision addresses feedback from Coursework 1 by presenting the site structure as a proper <strong>hierarchical tree diagram</strong> with a numbering system distinguishing parent and child pages, and explicitly mapping the deeper content items from the inventory (User Profile, Emergency Requests, Admin Dashboard) into the tree.</p>
+
+      <div class="tree">
+        <ul>
+          <li>
+            <span class="node root"><span class="num-label" style="color:#fff">0.0</span> Uganda Blood Link (Root)</span>
+            <ul>
+              <li>
+                <span class="node"><span class="num-label">1.0</span> Home</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">1.1</span> Hero &amp; Welcome</span></li>
+                  <li><span class="node child"><span class="num-label">1.2</span> Live Stats</span></li>
+                  <li><span class="node child"><span class="num-label">1.3</span> How It Works</span></li>
+                  <li><span class="node child"><span class="num-label">1.4</span> Blood Types Needed Today</span></li>
+                  <li><span class="node child"><span class="num-label">1.5</span> Latest News Preview</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">2.0</span> About Us</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">2.1</span> Our Story</span></li>
+                  <li><span class="node child"><span class="num-label">2.2</span> Mission, Vision &amp; Objectives</span></li>
+                  <li><span class="node child"><span class="num-label">2.3</span> Team Members</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">3.0</span> Register as Donor</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">3.1</span> Personal Details</span></li>
+                  <li><span class="node child"><span class="num-label">3.2</span> Blood Group &amp; Location</span></li>
+                  <li><span class="node child"><span class="num-label">3.3</span> Account Credentials</span></li>
+                  <li><span class="node child"><span class="num-label">3.4</span> Consent &amp; Eligibility</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">4.0</span> Login</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">4.1</span> Credentials Form</span></li>
+                  <li><span class="node child"><span class="num-label">4.2</span> Forgot Password</span></li>
+                  <li><span class="node child"><span class="num-label">4.3</span> Register Link</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">5.0</span> Find Donor</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">5.1</span> Search Filters (Blood, District, Hospital)</span></li>
+                  <li><span class="node child"><span class="num-label">5.2</span> Donor Results Table</span></li>
+                  <li><span class="node child"><span class="num-label">5.3</span> Request Action → 6.0 Emergency</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">6.0</span> Emergency Requests</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">6.1</span> Urgency &amp; Units</span></li>
+                  <li><span class="node child"><span class="num-label">6.2</span> Patient Details</span></li>
+                  <li><span class="node child"><span class="num-label">6.3</span> Hospital Details</span></li>
+                  <li><span class="node child"><span class="num-label">6.4</span> 24/7 Hotline Info</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">7.0</span> Blood Donation Information</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">7.1</span> Eligibility Criteria</span></li>
+                  <li><span class="node child"><span class="num-label">7.2</span> Compatibility Chart</span></li>
+                  <li><span class="node child"><span class="num-label">7.3</span> Donation Process (3 Steps)</span></li>
+                  <li><span class="node child"><span class="num-label">7.4</span> Benefits of Donating</span></li>
+                  <li><span class="node child"><span class="num-label">7.5</span> Quick FAQs</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">8.0</span> News &amp; Events</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">8.1</span> Campaigns</span></li>
+                  <li><span class="node child"><span class="num-label">8.2</span> Announcements</span></li>
+                  <li><span class="node child"><span class="num-label">8.3</span> Community Stories</span></li>
+                  <li><span class="node child"><span class="num-label">8.4</span> Milestones</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">9.0</span> Contact Us</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">9.1</span> Contact Form</span></li>
+                  <li><span class="node child"><span class="num-label">9.2</span> Phone &amp; Email</span></li>
+                  <li><span class="node child"><span class="num-label">9.3</span> Office Location &amp; Map</span></li>
+                  <li><span class="node child"><span class="num-label">9.4</span> Social Media</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">10.0</span> Admin Dashboard</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">10.1</span> Overview &amp; Stat Cards</span></li>
+                  <li><span class="node child"><span class="num-label">10.2</span> Manage Donors</span></li>
+                  <li><span class="node child"><span class="num-label">10.3</span> Manage Hospitals</span></li>
+                  <li><span class="node child"><span class="num-label">10.4</span> Manage Emergency Requests</span></li>
+                  <li><span class="node child"><span class="num-label">10.5</span> Manage Users</span></li>
+                  <li><span class="node child"><span class="num-label">10.6</span> Reports &amp; Analytics</span></li>
+                  <li><span class="node child"><span class="num-label">10.7</span> Manage News &amp; Events</span></li>
+                  <li><span class="node child"><span class="num-label">10.8</span> Settings</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">11.0</span> User Profile</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">11.1</span> Personal Information</span></li>
+                  <li><span class="node child"><span class="num-label">11.2</span> Availability Status</span></li>
+                  <li><span class="node child"><span class="num-label">11.3</span> Donation History</span></li>
+                  <li><span class="node child"><span class="num-label">11.4</span> Request Matches</span></li>
+                  <li><span class="node child"><span class="num-label">11.5</span> Certificates Download</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">12.0</span> Privacy Policy</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">12.1</span> Data Collection &amp; Use</span></li>
+                  <li><span class="node child"><span class="num-label">12.2</span> User Rights</span></li>
+                  <li><span class="node child"><span class="num-label">12.3</span> Security &amp; Retention</span></li>
+                </ul>
+              </li>
+              <li>
+                <span class="node"><span class="num-label">13.0</span> Help / FAQs</span>
+                <ul>
+                  <li><span class="node child"><span class="num-label">13.1</span> General FAQs</span></li>
+                  <li><span class="node child"><span class="num-label">13.2</span> Donor FAQs</span></li>
+                  <li><span class="node child"><span class="num-label">13.3</span> Patient FAQs</span></li>
+                  <li><span class="node child"><span class="num-label">13.4</span> Hospital FAQs</span></li>
+                  <li><span class="node child"><span class="num-label">13.5</span> Technical &amp; Privacy FAQs</span></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <div class="alert alert-success" style="margin-top:2rem">
+        <strong>Note on hierarchy:</strong> Level 0 is the site root. Level 1 nodes (1.0 – 13.0) are the top-level pages accessible from the main navigation. Level 2 nodes (X.Y) are the deeper content items and sections within each parent page — including the User Profile (11.x), Emergency Requests (6.x), and Admin Dashboard (10.x) items highlighted in the CW1 feedback.
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Website Features -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2>4. Website Features</h2>
+      <div class="grid-2">
+        <div>
+          <h3>Functional Features</h3>
+          <ul style="margin-left:1.5rem; color:var(--color-text-muted)">
+            <li>User registration and login</li>
+            <li>Blood donor search by group, district, hospital</li>
+            <li>Emergency blood request submission</li>
+            <li>Admin dashboard with donor/hospital/request management</li>
+            <li>Donor profile with availability toggle and history</li>
+            <li>Contact and feedback forms</li>
+            <li>News and campaigns section</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Design Features</h3>
+          <ul style="margin-left:1.5rem; color:var(--color-text-muted)">
+            <li>Fully responsive (mobile, tablet, desktop)</li>
+            <li>Consistent navigation across all pages</li>
+            <li>Semantic HTML5 following W3C standards</li>
+            <li>Accessible form labels and keyboard navigation</li>
+            <li>Emergency banner visible on every page</li>
+            <li>Clean, medical-appropriate visual identity</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Technology Stack -->
+  <section class="section">
+    <div class="container">
+      <h2>5. Technology Stack</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon"></div>
+          <h3>Frontend</h3>
+          <p>HTML5, CSS3 (Grid &amp; Flexbox), Google Fonts (Inter, Poppins). No JavaScript framework — vanilla HTML/CSS for W3C compliance.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"></div>
+          <h3>Backend (Planned)</h3>
+          <p>PHP or Python/Django for server-side logic in the next phase. Current CW2 delivers the static HTML/CSS frontend as specified.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"></div>
+          <h3>Database (Planned)</h3>
+          <p>MySQL for structured storage of donors, hospitals, requests, and audit logs in the production build.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Hosting -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2>6. Hosting Choice (10 marks)</h2>
+      <p>After comparing free webhosting options for static HTML/CSS sites, the group selected <strong>InfinityFree</strong> as the primary host with GitHub Pages as a backup mirror.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>InfinityFree  Chosen</h3>
+          <p><strong>URL:</strong> infinityfree.net</p>
+          <p><strong>Why:</strong> Unlimited disk space, unlimited bandwidth, free subdomain, supports PHP + MySQL for future backend, cPanel access, no forced ads.</p>
+        </div>
+        <div class="card">
+          <h3>GitHub Pages (Backup)</h3>
+          <p><strong>URL:</strong> pages.github.com</p>
+          <p><strong>Why:</strong> Reliable static hosting via git, free HTTPS, custom domain support. Static-only — no PHP.</p>
+        </div>
+        <div class="card">
+          <h3>000webhost (Considered)</h3>
+          <p><strong>URL:</strong> 000webhost.com</p>
+          <p><strong>Why not chosen:</strong> Enforced downtime on free plan, ads on some pages, lower storage than InfinityFree.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Team -->
+  <section class="section">
+    <div class="container">
+      <h2>7. Group Members — Group 1</h2>
+      <p style="color:var(--color-text-muted)">Internet Technology and Web Design (1302 ST) · Victoria University Kampala · Lecturer: Mrs. Najjemba Olivia Damalie</p>
+      <div class="table-wrap" style="margin-top:1rem">
+        <table>
+          <thead><tr><th>#</th><th>Name</th><th>Registration Number</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Ninsiima Douglas</td><td>VU-BCS-2511-1608-DAY</td></tr>
+            <tr><td>2</td><td>Wamusi Gratian Thaddeus</td><td>VU-BCS-2603-2670-DAY</td></tr>
+            <tr><td>3</td><td>Mupenzi Major Biryeija</td><td>VU-BCD-2603-1098-DAY</td></tr>
+            <tr><td>4</td><td>Liibaan Bashiir Mahamuud</td><td>VU-BIT-2603-3032-DAY</td></tr>
+            <tr><td>5</td><td>Inikwali Lipay Dorcas</td><td>VU-BBC-2511-1552-DAY</td></tr>
+            <tr><td>6</td><td>Kazi Fredrick</td><td>VU-BIT-2511-1706-DAY</td></tr>
+            <tr><td>7</td><td>Dominic Deng Kuol</td><td>VU-BCD-2603-1885-DAY</td></tr>
+            <tr><td>8</td><td>Kilawima Patcho</td><td>VU-BIT-2511-0357-DAY</td></tr>
+            <tr><td>9</td><td>Kwemboi Ramazan</td><td>VU-BIT-2511-1703-DAY</td></tr>
+            <tr><td>10</td><td>Katongole Ibrahim Ssemata</td><td>VU-BCD-2603-2658-DAY</td></tr>
+            <tr><td>11</td><td>Mwesigwa Japheth</td><td>VU-BBC-2511-1177-DAY</td></tr>
+            <tr><td>12</td><td>Dembe Emmanuel</td><td>VU-BCD-2603-1487-DAY</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="find-donor.html">Find Donor</a></li><li><a href="donation-info.html">Donation Info</a></li></ul></div>
+        <div class="footer-col"><h4>Account</h4><ul><li><a href="register.html">Register</a></li><li><a href="login.html">Login</a></li><li><a href="profile.html">My Profile</a></li><li><a href="dashboard.html">Admin</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="faqs.html">Help / FAQs</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="documentation.html">Project Docs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)</div>
+    </div>
+  </footer>
+
+</body>
+</html>

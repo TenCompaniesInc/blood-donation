@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Blood Request — Uganda Blood Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-banner">
+    🩸 You are on the emergency request page. Submit the form below or call our 24/7 hotline: <a href="tel:+256800100200">0800 100 200</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html">Find Donor</a></li>
+        <li><a href="donation-info.html">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta active">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span class="current">Emergency Request</span></div>
+      <h1 style="color:var(--color-primary)">Emergency Blood Request</h1>
+      <p style="color:var(--color-text-muted); max-width:700px">Submit an urgent request. Matched donors and the nearest blood bank will be notified within 3 minutes.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <form class="form-wrap" style="max-width:720px; border-top:6px solid var(--color-primary)" onsubmit="event.preventDefault(); alert('Emergency request submitted. Matched donors are being notified now. Hospital will contact you shortly.');">
+        <h2 style="color:var(--color-primary)">Submit Emergency Request</h2>
+
+        <div class="alert alert-warning">
+          <strong>Time-critical:</strong> If the patient is in immediate danger, also call our hotline <a href="tel:+256800100200">0800 100 200</a> in parallel.
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="urgency">Urgency Level <span class="required">*</span></label>
+            <select id="urgency" required>
+              <option value="">Select</option>
+              <option>🔴 Critical — needed within 1 hour</option>
+              <option>🟠 High — needed today</option>
+              <option>🟡 Moderate — needed within 24 hours</option>
+              <option>🟢 Routine — needed within 3 days</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="units">Units Required <span class="required">*</span></label>
+            <input type="number" id="units" min="1" max="20" required placeholder="e.g. 2">
+          </div>
+        </div>
+
+        <h3 style="margin-top:1.5rem; color:var(--color-primary-dark)">Patient Details</h3>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="p-name">Patient Full Name <span class="required">*</span></label>
+            <input type="text" id="p-name" required placeholder="Patient's name">
+          </div>
+          <div class="form-group">
+            <label for="p-blood">Required Blood Group <span class="required">*</span></label>
+            <select id="p-blood" required>
+              <option value="">Select</option>
+              <option>A+</option><option>A-</option>
+              <option>B+</option><option>B-</option>
+              <option>AB+</option><option>AB-</option>
+              <option>O+</option><option>O-</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="p-condition">Medical Condition / Reason <span class="required">*</span></label>
+          <textarea id="p-condition" required placeholder="e.g. postpartum hemorrhage, road traffic accident, surgery, severe anemia..."></textarea>
+        </div>
+
+        <h3 style="margin-top:1.5rem; color:var(--color-primary-dark)">Hospital Details</h3>
+
+        <div class="form-group">
+          <label for="h-name">Hospital Name <span class="required">*</span></label>
+          <input type="text" id="h-name" required placeholder="e.g. Mulago National Referral Hospital">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="h-district">District <span class="required">*</span></label>
+            <select id="h-district" required>
+              <option value="">Select</option>
+              <option>Kampala</option><option>Wakiso</option>
+              <option>Mukono</option><option>Jinja</option>
+              <option>Mbarara</option><option>Gulu</option>
+              <option>Mbale</option><option>Fort Portal</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="h-ward">Ward / Department</label>
+            <input type="text" id="h-ward" placeholder="e.g. Maternity, ICU">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-name">Contact Person <span class="required">*</span></label>
+          <input type="text" id="contact-name" required placeholder="Attending doctor / family member">
+        </div>
+
+        <div class="form-group">
+          <label for="contact-phone">Contact Phone <span class="required">*</span></label>
+          <input type="tel" id="contact-phone" required placeholder="+256 700 000 000">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">🩸 Submit Emergency Request</button>
+
+        <p style="text-align:center; margin-top:1rem; color:var(--color-text-muted); font-size:0.9rem">
+          By submitting, you confirm this is a genuine medical request. False emergency requests are a serious offense.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="find-donor.html">Find Donor</a></li><li><a href="donation-info.html">Donation Info</a></li></ul></div>
+        <div class="footer-col"><h4>Account</h4><ul><li><a href="register.html">Register</a></li><li><a href="login.html">Login</a></li><li><a href="profile.html">My Profile</a></li><li><a href="dashboard.html">Admin</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="faqs.html">Help / FAQs</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="documentation.html">Project Docs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)</div>
+    </div>
+  </footer>
+
+</body>
+</html>

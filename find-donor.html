@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find a Donor — Uganda Blood Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-banner">
+    🩸 Emergency? Blood needed urgently? <a href="emergency.html">Submit an emergency request</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html" class="active">Find Donor</a></li>
+        <li><a href="donation-info.html">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span class="current">Find Donor</span></div>
+      <h1>Find a Blood Donor Near You</h1>
+      <p style="color:var(--color-text-muted); max-width:700px">Search Uganda's donor network by blood group, district, or nearest hospital.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <form class="form-wrap" style="max-width:900px" onsubmit="event.preventDefault(); document.getElementById('results').scrollIntoView({behavior:'smooth'});">
+        <h2>Search Filters</h2>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="s-blood">Blood Group <span class="required">*</span></label>
+            <select id="s-blood" required>
+              <option value="">Any</option>
+              <option>A+</option><option>A-</option>
+              <option>B+</option><option>B-</option>
+              <option>AB+</option><option>AB-</option>
+              <option>O+</option><option>O-</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="s-district">District</label>
+            <select id="s-district">
+              <option value="">Any District</option>
+              <option>Kampala</option><option>Wakiso</option>
+              <option>Mukono</option><option>Jinja</option>
+              <option>Mbarara</option><option>Gulu</option>
+              <option>Mbale</option><option>Fort Portal</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="s-hospital">Nearest Hospital</label>
+          <select id="s-hospital">
+            <option value="">Any</option>
+            <option>Mulago National Referral Hospital</option>
+            <option>Nsambya Hospital</option>
+            <option>Nakasero Hospital</option>
+            <option>International Hospital Kampala (IHK)</option>
+            <option>Kiruddu Referral Hospital</option>
+            <option>Mengo Hospital</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg">Search Donors</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="results">
+    <div class="container">
+      <h2>Available Donors <span style="color:var(--color-text-muted); font-size:1rem; font-weight:400">(sample results)</span></h2>
+      <div class="alert alert-info">Contact details are only revealed after verified emergency requests. Anonymous handles are shown here for privacy.</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Donor</th>
+              <th>Blood Group</th>
+              <th>District</th>
+              <th>Last Donation</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Donor #2418</td>
+              <td><strong>O⁻</strong></td>
+              <td>Kampala Central</td>
+              <td>4 months ago</td>
+              <td><span class="badge badge-green">Available</span></td>
+              <td><a href="emergency.html" class="btn btn-outline" style="padding:6px 14px; font-size:0.85rem">Request</a></td>
+            </tr>
+            <tr>
+              <td>Donor #8912</td>
+              <td><strong>A⁺</strong></td>
+              <td>Wakiso</td>
+              <td>2 months ago</td>
+              <td><span class="badge badge-green">Available</span></td>
+              <td><a href="emergency.html" class="btn btn-outline" style="padding:6px 14px; font-size:0.85rem">Request</a></td>
+            </tr>
+            <tr>
+              <td>Donor #5501</td>
+              <td><strong>B⁻</strong></td>
+              <td>Mukono</td>
+              <td>6 months ago</td>
+              <td><span class="badge badge-green">Available</span></td>
+              <td><a href="emergency.html" class="btn btn-outline" style="padding:6px 14px; font-size:0.85rem">Request</a></td>
+            </tr>
+            <tr>
+              <td>Donor #7736</td>
+              <td><strong>AB⁺</strong></td>
+              <td>Kampala Central</td>
+              <td>1 week ago</td>
+              <td><span class="badge badge-amber">Recovering</span></td>
+              <td><a href="#" class="btn btn-outline" style="padding:6px 14px; font-size:0.85rem; opacity:0.5">Unavailable</a></td>
+            </tr>
+            <tr>
+              <td>Donor #3145</td>
+              <td><strong>O⁺</strong></td>
+              <td>Jinja</td>
+              <td>3 months ago</td>
+              <td><span class="badge badge-green">Available</span></td>
+              <td><a href="emergency.html" class="btn btn-outline" style="padding:6px 14px; font-size:0.85rem">Request</a></td>
+            </tr>
+            <tr>
+              <td>Donor #6027</td>
+              <td><strong>A⁻</strong></td>
+              <td>Mbarara</td>
+              <td>5 months ago</td>
+              <td><span class="badge badge-green">Available</span></td>
+              <td><a href="emergency.html" class="btn btn-outline" style="padding:6px 14px; font-size:0.85rem">Request</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="find-donor.html">Find Donor</a></li><li><a href="donation-info.html">Donation Info</a></li></ul></div>
+        <div class="footer-col"><h4>Account</h4><ul><li><a href="register.html">Register</a></li><li><a href="login.html">Login</a></li><li><a href="profile.html">My Profile</a></li><li><a href="dashboard.html">Admin</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="faqs.html">Help / FAQs</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="documentation.html">Project Docs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)</div>
+    </div>
+  </footer>
+
+</body>
+</html>

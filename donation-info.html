@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donation Information — Uganda Blood Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-banner">
+    🩸 Emergency? Blood needed urgently? <a href="emergency.html">Submit an emergency request</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html">Find Donor</a></li>
+        <li><a href="donation-info.html" class="active">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span class="current">Donation Info</span></div>
+      <h1>Everything You Need to Know About Donating</h1>
+      <p style="color:var(--color-text-muted); max-width:700px">Facts, eligibility, the process, and the benefits. Read this before your first donation.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <h2>Am I Eligible?</h2>
+          <p>Most healthy adults in Uganda can donate blood. The basic criteria:</p>
+          <ul style="margin-left:1.5rem; color:var(--color-text-muted)">
+            <li>Aged 18 to 65</li>
+            <li>Weigh at least 50 kg</li>
+            <li>Feel well and healthy on the day</li>
+            <li>Have not donated in the past 3 months (men) or 4 months (women)</li>
+            <li>No recent tattoos, piercings, or major surgery in the last 6 months</li>
+            <li>Not currently pregnant or breastfeeding</li>
+            <li>No history of blood-borne infections</li>
+          </ul>
+          <p style="margin-top:1rem"><a href="register.html" class="btn btn-primary">Check Eligibility & Register</a></p>
+        </div>
+        <div>
+          <h2>Blood Type Compatibility</h2>
+          <p>Not all blood types work together. Here's a quick reference of who can receive from whom:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Blood Group</th><th>Can Donate To</th><th>Can Receive From</th></tr></thead>
+              <tbody>
+                <tr><td><strong>O⁻</strong></td><td>Everyone</td><td>O⁻</td></tr>
+                <tr><td><strong>O⁺</strong></td><td>O⁺, A⁺, B⁺, AB⁺</td><td>O⁺, O⁻</td></tr>
+                <tr><td><strong>A⁻</strong></td><td>A⁻, A⁺, AB⁻, AB⁺</td><td>A⁻, O⁻</td></tr>
+                <tr><td><strong>A⁺</strong></td><td>A⁺, AB⁺</td><td>A, O</td></tr>
+                <tr><td><strong>B⁻</strong></td><td>B⁻, B⁺, AB⁻, AB⁺</td><td>B⁻, O⁻</td></tr>
+                <tr><td><strong>B⁺</strong></td><td>B⁺, AB⁺</td><td>B, O</td></tr>
+                <tr><td><strong>AB⁻</strong></td><td>AB⁻, AB⁺</td><td>AB⁻, A⁻, B⁻, O⁻</td></tr>
+                <tr><td><strong>AB⁺</strong></td><td>AB⁺</td><td>Everyone</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2 style="text-align:center">The Donation Process — Step by Step</h2>
+      <div class="grid-3" style="margin-top:2rem">
+        <div class="card">
+          <div class="card-icon">1</div>
+          <h3>Registration & Screening</h3>
+          <p>You fill in a short health questionnaire and a nurse checks your weight, blood pressure, and hemoglobin level. Takes about 10 minutes.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">2</div>
+          <h3>The Donation</h3>
+          <p>You lie back comfortably. A trained phlebotomist inserts a sterile needle. Around 450ml of blood is drawn over 8 to 10 minutes.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">3</div>
+          <h3>Rest & Refreshments</h3>
+          <p>You rest for 15 minutes, drink water and juice, eat a snack, and go home. You are back to normal activity the same day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 style="text-align:center">Why Donate?</h2>
+      <div class="grid-3" style="margin-top:2rem">
+        <div class="card">
+          <div class="card-icon"></div>
+          <h3>Save Up To 3 Lives</h3>
+          <p>One donation is separated into red cells, plasma, and platelets — each helping a different patient.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🩺</div>
+          <h3>Free Health Check</h3>
+          <p>Every donation includes a free screening for HIV, Hepatitis B and C, and syphilis. Your test results are private.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"></div>
+          <h3>Stimulates New Blood</h3>
+          <p>Regular donation encourages your body to produce fresh blood cells, which can improve cardiovascular health.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 style="text-align:center">Our Partners</h2>
+      <p style="text-align:center; color:var(--color-text-muted); margin-bottom:3rem">Working hand-in-hand with Uganda's leading blood service organizations.</p>
+      <div class="grid-2" style="max-width:800px; margin:0 auto">
+        <div class="partner-card">
+          <img src="images/urcs.jpeg" alt="Uganda Red Cross Society" class="partner-logo">
+          <h3>Uganda Red Cross Society</h3>
+          <p>Partnering to expand donor mobilization, run community blood drives, and coordinate emergency response teams across all districts.</p>
+        </div>
+        <div class="partner-card">
+          <img src="images/nbs.jpeg" alt="Uganda National Blood Services" class="partner-logo">
+          <h3>Uganda National Blood Services</h3>
+          <p>Ensuring every donation collected through Uganda Blood Link meets the highest national safety, screening, and quality standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2>Quick FAQs</h2>
+      <details class="faq-item"><summary>Does donating blood hurt?</summary><p>Only a brief pinch when the needle goes in. Most donors report no other discomfort.</p></details>
+      <details class="faq-item"><summary>How long before I can donate again?</summary><p>3 months for men, 4 months for women. Your body fully replaces the donated blood within a few weeks.</p></details>
+      <details class="faq-item"><summary>Will I feel weak afterwards?</summary><p>Some people feel light-headed briefly. Eating, drinking water, and resting for 15 minutes prevents most side effects.</p></details>
+      <details class="faq-item"><summary>Is blood donation free?</summary><p>Yes — donating is voluntary and free. Blood is also provided free to patients through the Uganda Blood Transfusion Service.</p></details>
+      <p style="margin-top:2rem"><a href="faqs.html" class="btn btn-outline">See All FAQs</a></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="find-donor.html">Find Donor</a></li><li><a href="donation-info.html">Donation Info</a></li></ul></div>
+        <div class="footer-col"><h4>Account</h4><ul><li><a href="register.html">Register</a></li><li><a href="login.html">Login</a></li><li><a href="profile.html">My Profile</a></li><li><a href="dashboard.html">Admin</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="faqs.html">Help / FAQs</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="documentation.html">Project Docs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)</div>
+    </div>
+  </footer>
+
+</body>
+</html>

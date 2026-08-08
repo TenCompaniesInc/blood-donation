@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — Uganda Blood Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-banner">
+    🩸 Emergency? Blood needed urgently? <a href="emergency.html">Submit an emergency request</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html">Find Donor</a></li>
+        <li><a href="donation-info.html">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span class="current">Admin Dashboard</span></div>
+      <h1>Admin Dashboard</h1>
+      <p style="color:var(--color-text-muted)">Manage donors, hospitals, requests, users, and reports across the network.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="dashboard-layout">
+
+        <aside class="sidebar">
+          <h3>Admin Menu</h3>
+          <ul>
+            <li><a href="#" class="active"> Overview</a></li>
+            <li><a href="#donors"> Donors</a></li>
+            <li><a href="#hospitals">Hospitals</a></li>
+            <li><a href="#requests">Emergency Requests</a></li>
+            <li><a href="#users">Users</a></li>
+            <li><a href="#reports"> Reports</a></li>
+            <li><a href="#news"> News &amp; Events</a></li>
+            <li><a href="#settings"> Settings</a></li>
+            <li><a href="index.html">Back to Site</a></li>
+          </ul>
+        </aside>
+
+        <div class="dashboard-main">
+          <div class="stat-cards">
+            <div class="stat-card"><div class="num">12,480</div><div class="lbl">Total Donors</div></div>
+            <div class="stat-card"><div class="num">340</div><div class="lbl">Partner Hospitals</div></div>
+            <div class="stat-card"><div class="num">47</div><div class="lbl">Active Requests</div></div>
+            <div class="stat-card"><div class="num">8,900</div><div class="lbl">Lives Saved</div></div>
+          </div>
+
+          <h2 id="requests">Recent Emergency Requests</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th><th>Patient</th><th>Blood Group</th><th>Hospital</th><th>Urgency</th><th>Status</th><th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#R2401</td><td>Nakato M.</td><td>O⁻</td><td>Mulago</td>
+                  <td><span class="badge badge-red">Critical</span></td>
+                  <td><span class="badge badge-amber">In Progress</span></td>
+                  <td><a href="#" class="btn btn-outline" style="padding:4px 10px; font-size:0.8rem">View</a></td>
+                </tr>
+                <tr>
+                  <td>#R2400</td><td>Ochieng D.</td><td>A⁺</td><td>Nsambya</td>
+                  <td><span class="badge badge-amber">High</span></td>
+                  <td><span class="badge badge-green">Fulfilled</span></td>
+                  <td><a href="#" class="btn btn-outline" style="padding:4px 10px; font-size:0.8rem">View</a></td>
+                </tr>
+                <tr>
+                  <td>#R2399</td><td>Alinda K.</td><td>B⁻</td><td>IHK Kampala</td>
+                  <td><span class="badge badge-red">Critical</span></td>
+                  <td><span class="badge badge-green">Fulfilled</span></td>
+                  <td><a href="#" class="btn btn-outline" style="padding:4px 10px; font-size:0.8rem">View</a></td>
+                </tr>
+                <tr>
+                  <td>#R2398</td><td>Ssenyonga P.</td><td>AB⁺</td><td>Mengo</td>
+                  <td><span class="badge badge-amber">Moderate</span></td>
+                  <td><span class="badge badge-amber">In Progress</span></td>
+                  <td><a href="#" class="btn btn-outline" style="padding:4px 10px; font-size:0.8rem">View</a></td>
+                </tr>
+                <tr>
+                  <td>#R2397</td><td>Nabirye R.</td><td>O⁺</td><td>Kiruddu</td>
+                  <td><span class="badge badge-green">Routine</span></td>
+                  <td><span class="badge badge-green">Fulfilled</span></td>
+                  <td><a href="#" class="btn btn-outline" style="padding:4px 10px; font-size:0.8rem">View</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="donors" style="margin-top:3rem">Registered Donors — Recent Activity</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Donor ID</th><th>Name</th><th>Blood</th><th>District</th><th>Last Donation</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>#D2418</td><td>Kato M.</td><td>O⁻</td><td>Kampala</td><td>4 months ago</td><td><span class="badge badge-green">Active</span></td></tr>
+                <tr><td>#D8912</td><td>Nampijja S.</td><td>A⁺</td><td>Wakiso</td><td>2 months ago</td><td><span class="badge badge-green">Active</span></td></tr>
+                <tr><td>#D5501</td><td>Ochola J.</td><td>B⁻</td><td>Mukono</td><td>6 months ago</td><td><span class="badge badge-green">Active</span></td></tr>
+                <tr><td>#D7736</td><td>Ssebugwawo A.</td><td>AB⁺</td><td>Kampala</td><td>1 week ago</td><td><span class="badge badge-amber">Recovering</span></td></tr>
+                <tr><td>#D3145</td><td>Bwire T.</td><td>O⁺</td><td>Jinja</td><td>3 months ago</td><td><span class="badge badge-green">Active</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="hospitals" style="margin-top:3rem">Partner Hospitals</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Hospital</th><th>District</th><th>Requests This Month</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>Mulago National Referral</td><td>Kampala</td><td>142</td><td><span class="badge badge-green">Active</span></td></tr>
+                <tr><td>Nsambya Hospital</td><td>Kampala</td><td>89</td><td><span class="badge badge-green">Active</span></td></tr>
+                <tr><td>IHK Kampala</td><td>Kampala</td><td>67</td><td><span class="badge badge-green">Active</span></td></tr>
+                <tr><td>Mengo Hospital</td><td>Kampala</td><td>54</td><td><span class="badge badge-green">Active</span></td></tr>
+                <tr><td>Kiruddu Referral</td><td>Kampala</td><td>41</td><td><span class="badge badge-green">Active</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="find-donor.html">Find Donor</a></li><li><a href="donation-info.html">Donation Info</a></li></ul></div>
+        <div class="footer-col"><h4>Account</h4><ul><li><a href="register.html">Register</a></li><li><a href="login.html">Login</a></li><li><a href="profile.html">My Profile</a></li><li><a href="dashboard.html">Admin</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="faqs.html">Help / FAQs</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="documentation.html">Project Docs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)</div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Uganda Blood Link | Online Blood Donation Management System</title>
+  <meta name="description" content="Uganda's online blood donation platform connecting donors, hospitals, and patients in real time.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Emergency Banner -->
+  <div class="emergency-banner">
+    🩸 Emergency? Blood needed urgently? <a href="emergency.html">Submit an emergency request</a>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo">
+        <img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark">
+        <span>Uganda Blood Link</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html">Find Donor</a></li>
+        <li><a href="donation-info.html">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Every drop saves a life. Be someone's reason to live.</h1>
+        <p>Uganda Blood Link connects blood donors, hospitals, and patients in real time. Register once, respond when a life needs you.</p>
+        <div class="hero-actions">
+          <a href="register.html" class="btn btn-primary btn-lg">Become a Donor</a>
+          <a href="find-donor.html" class="btn btn-outline btn-lg">Find a Donor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div><span class="stat-number">12,480</span><span class="stat-label">Registered Donors</span></div>
+        <div><span class="stat-number">340+</span><span class="stat-label">Partner Hospitals</span></div>
+        <div><span class="stat-number">8,900</span><span class="stat-label">Lives Saved</span></div>
+        <div><span class="stat-number">24/7</span><span class="stat-label">Emergency Response</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section class="section">
+    <div class="container">
+      <h2 style="text-align:center">How It Works</h2>
+      <p style="text-align:center; color:var(--color-text-muted); margin-bottom:3rem">Three simple steps to save a life.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">1</div>
+          <h3>Register</h3>
+          <p>Sign up in under two minutes. Share your blood group, location, and contact so hospitals can find you when it matters.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">2</div>
+          <h3>Get Notified</h3>
+          <p>When a hospital or patient near you needs your blood group, we send an instant request straight to your phone.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">3</div>
+          <h3>Save a Life</h3>
+          <p>Confirm, walk into the nearest partner hospital, and donate. One donation can save up to three lives.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blood Groups Needed -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 style="text-align:center">Blood Types Most Needed Today</h2>
+      <p style="text-align:center; color:var(--color-text-muted); margin-bottom:3rem">Live status from partner blood banks across Uganda.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>O⁻ Universal Donor</h3>
+          <p><span class="badge badge-red">Critical Shortage</span></p>
+          <p>Only 6% of donors carry this type but it can be transfused to anyone. Mulago and Nsambya banks are critically low.</p>
+        </div>
+        <div class="card">
+          <h3>A⁺ Common Need</h3>
+          <p><span class="badge badge-amber">Low Stock</span></p>
+          <p>High demand for surgery patients this week. Consider donating if you match.</p>
+        </div>
+        <div class="card">
+          <h3>B⁻ Rare Group</h3>
+          <p><span class="badge badge-red">Critical Shortage</span></p>
+          <p>Only 2% of Ugandans have this type. If you do, you are literally irreplaceable to someone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News -->
+  <section class="section">
+    <div class="container">
+      <h2>Latest News</h2>
+      <div class="grid-3">
+        <div class="card">
+          <p style="color:var(--color-text-muted); font-size:0.85rem">Nov 12, 2026</p>
+          <h3>National Blood Drive at Makerere</h3>
+          <p>Join 500+ students donating at the Freedom Square blood drive next Saturday.</p>
+          <a href="news.html">Read more →</a>
+        </div>
+        <div class="card">
+          <p style="color:var(--color-text-muted); font-size:0.85rem">Nov 5, 2026</p>
+          <h3>Partner Hospitals Expand to Gulu</h3>
+          <p>Four new partner hospitals join the network in Northern Uganda.</p>
+          <a href="news.html">Read more →</a>
+        </div>
+        <div class="card">
+          <p style="color:var(--color-text-muted); font-size:0.85rem">Oct 28, 2026</p>
+          <h3>World Blood Donor Day Highlights</h3>
+          <p>Uganda recorded its highest single-day donations ever this June.</p>
+          <a href="news.html">Read more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem">
+            <img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark">
+            <span>Uganda Blood Link</span>
+          </div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="find-donor.html">Find Donor</a></li>
+            <li><a href="donation-info.html">Donation Info</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+            <li><a href="dashboard.html">Admin</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="faqs.html">Help / FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="documentation.html">Project Docs</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

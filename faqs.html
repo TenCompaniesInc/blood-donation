@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help &amp; FAQs — Uganda Blood Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-banner">
+    🩸 Emergency? Blood needed urgently? <a href="emergency.html">Submit an emergency request</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html">Find Donor</a></li>
+        <li><a href="donation-info.html">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span class="current">Help &amp; FAQs</span></div>
+      <h1>Frequently Asked Questions</h1>
+      <p style="color:var(--color-text-muted); max-width:700px">Common questions from donors, patients, and hospital staff — answered.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:900px">
+
+      <h2>General</h2>
+      <details class="faq-item"><summary>What is Uganda Blood Link?</summary><p>Uganda Blood Link is an online platform that connects blood donors with hospitals and patients across Uganda in real time. Donors register once, and when a hospital in their district needs their blood group, they receive an instant notification.</p></details>
+      <details class="faq-item"><summary>Is Uganda Blood Link free to use?</summary><p>Yes. It is completely free for donors, patients, and their families. Partner hospitals cover platform costs through a small operational fee.</p></details>
+      <details class="faq-item"><summary>Who runs Uganda Blood Link?</summary><p>It is a student-built platform originally created by Group 1 of the Internet Technology and Web Design module (1302 ST) at Victoria University Kampala, working in partnership with the Uganda Blood Transfusion Service.</p></details>
+
+      <h2 style="margin-top:2rem">For Donors</h2>
+      <details class="faq-item"><summary>How do I register as a donor?</summary><p>Click "Register as Donor" and fill in the short form. It takes about two minutes. You will need a valid phone number and email address.</p></details>
+      <details class="faq-item"><summary>Am I eligible to donate?</summary><p>You must be 18 to 65 years old, weigh at least 50 kg, and be in good health. See the full eligibility list on our <a href="donation-info.html">Donation Info page</a>.</p></details>
+      <details class="faq-item"><summary>How often can I donate?</summary><p>Every 3 months for men, every 4 months for women. Your body fully replaces the donated blood within a few weeks, but this waiting period ensures your iron levels stay healthy.</p></details>
+      <details class="faq-item"><summary>What happens when a request matches me?</summary><p>You will receive a notification via SMS and email. It tells you the hospital, urgency, and blood group needed. You reply YES to accept or NO to decline. If you accept, the hospital will call you with next steps.</p></details>
+      <details class="faq-item"><summary>Can I mark myself unavailable?</summary><p>Yes. In your profile, you can mark yourself as unavailable when traveling, sick, or otherwise unable to donate. You will not receive request notifications during this time.</p></details>
+      <details class="faq-item"><summary>Will I be paid for donating?</summary><p>No. Voluntary, unpaid donation is the only method allowed by the Uganda Blood Transfusion Service. Paid donation carries far higher safety risks and is illegal.</p></details>
+
+      <h2 style="margin-top:2rem">For Patients &amp; Families</h2>
+      <details class="faq-item"><summary>How do I request blood for a patient?</summary><p>Click the "Emergency" button in the top-right corner of any page. Fill in the patient's details, blood group needed, and hospital. Nearby donors will be notified within minutes.</p></details>
+      <details class="faq-item"><summary>Is there a fee for making a request?</summary><p>No. Blood is supplied free by the Uganda Blood Transfusion Service; you may only be charged the hospital's processing/handling fee.</p></details>
+      <details class="faq-item"><summary>How long does it take to find a match?</summary><p>In Kampala, most matches are made within 5 to 15 minutes. In remote districts it may take up to an hour. In critical cases, our hotline team will personally follow up.</p></details>
+
+      <h2 style="margin-top:2rem">For Hospitals</h2>
+      <details class="faq-item"><summary>How does my hospital become a partner?</summary><p>Contact <a href="mailto:partners@ugandabloodlink.org">partners@ugandabloodlink.org</a>. Onboarding takes about a week and includes staff training on the request system.</p></details>
+      <details class="faq-item"><summary>Do partner hospitals get admin access?</summary><p>Yes. Authorized hospital staff have their own dashboard to submit requests, view donor responses, and manage records.</p></details>
+
+      <h2 style="margin-top:2rem">Technical &amp; Privacy</h2>
+      <details class="faq-item"><summary>Is my personal information safe?</summary><p>Yes. All data is encrypted, and your contact details are only shared with hospitals when there is a verified matching request. Read our <a href="privacy.html">full Privacy Policy</a>.</p></details>
+      <details class="faq-item"><summary>What if I don't have a smartphone?</summary><p>No problem. You can register at any partner hospital, and requests will reach you as SMS you can reply to from any phone.</p></details>
+      <details class="faq-item"><summary>How do I delete my account?</summary><p>Log in, go to your profile, click "Delete Account". Your personal data is anonymized within 30 days.</p></details>
+
+      <div class="alert alert-info" style="margin-top:2rem">
+        Still have questions? <a href="contact.html">Contact us</a> or call our 24/7 hotline: <a href="tel:+256800100200">0800 100 200</a>.
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="find-donor.html">Find Donor</a></li><li><a href="donation-info.html">Donation Info</a></li></ul></div>
+        <div class="footer-col"><h4>Account</h4><ul><li><a href="register.html">Register</a></li><li><a href="login.html">Login</a></li><li><a href="profile.html">My Profile</a></li><li><a href="dashboard.html">Admin</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="faqs.html">Help / FAQs</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="documentation.html">Project Docs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)</div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile — Uganda Blood Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-banner">
+    🩸 Emergency? Blood needed urgently? <a href="emergency.html">Submit an emergency request</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="find-donor.html">Find Donor</a></li>
+        <li><a href="donation-info.html">Donation Info</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="emergency.html" class="nav-cta">Emergency</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span class="current">My Profile</span></div>
+      <h1>My Donor Profile</h1>
+      <p style="color:var(--color-text-muted)">View and manage your personal information, availability, and donation history.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="profile-header">
+        <div class="avatar">JK</div>
+        <div style="flex:1">
+          <h2 style="margin-bottom:0.25rem">Japheth Kato</h2>
+          <p style="color:var(--color-text-muted); margin-bottom:0.5rem">Donor ID: #D1177 · Registered: March 2026</p>
+          <p><span class="badge badge-red">Blood Group: O⁻</span> &nbsp; <span class="badge badge-green">Status: Available</span></p>
+        </div>
+        <a href="login.html" class="btn btn-outline">Log Out</a>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Personal Information</h3>
+          <p><strong>Full Name:</strong> Japheth Kato</p>
+          <p><strong>Date of Birth:</strong> 15 August 1998</p>
+          <p><strong>Phone:</strong> +256 700 123 456</p>
+          <p><strong>Email:</strong> japheth.k@example.com</p>
+          <p><strong>District:</strong> Wakiso</p>
+          <p><strong>Area:</strong> Bweyogerere</p>
+          <a href="#" class="btn btn-outline" style="margin-top:1rem">Edit Info</a>
+        </div>
+
+        <div class="card">
+          <h3>Availability Status</h3>
+          <p style="color:var(--color-text-muted)">Set whether you can currently be contacted for blood requests.</p>
+          <p><strong>Current status:</strong> <span class="badge badge-green">Available</span></p>
+          <p><strong>Next eligible donation:</strong> <span style="color:var(--color-accent-dark); font-weight:600">Now</span></p>
+          <p><strong>Preferred hospital:</strong> Mulago National Referral</p>
+          <div style="display:flex; gap:0.5rem; margin-top:1rem">
+            <button class="btn btn-accent" onclick="alert('You are now marked Available.')">Mark Available</button>
+            <button class="btn btn-outline" onclick="alert('You are now marked Unavailable.')">Mark Unavailable</button>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem">
+        <h2>Donation History</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Date</th><th>Hospital</th><th>Blood Group</th><th>Units</th><th>Status</th><th>Certificate</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Jul 12, 2026</td><td>Mulago National Referral</td><td>O⁻</td><td>1</td>
+                <td><span class="badge badge-green">Completed</span></td>
+                <td><a href="#" onclick="alert('Certificate would download.'); return false;">Download</a></td>
+              </tr>
+              <tr>
+                <td>Mar 22, 2026</td><td>Nsambya Hospital</td><td>O⁻</td><td>1</td>
+                <td><span class="badge badge-green">Completed</span></td>
+                <td><a href="#" onclick="alert('Certificate would download.'); return false;">Download</a></td>
+              </tr>
+              <tr>
+                <td>Nov 05, 2025</td><td>IHK Kampala</td><td>O⁻</td><td>1</td>
+                <td><span class="badge badge-green">Completed</span></td>
+                <td><a href="#" onclick="alert('Certificate would download.'); return false;">Download</a></td>
+              </tr>
+              <tr>
+                <td>Jun 18, 2025</td><td>Mulago National Referral</td><td>O⁻</td><td>1</td>
+                <td><span class="badge badge-green">Completed</span></td>
+                <td><a href="#" onclick="alert('Certificate would download.'); return false;">Download</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:1rem; color:var(--color-text-muted)"><strong>Total donations:</strong> 4 &nbsp;·&nbsp; <strong>Lives potentially saved:</strong> up to 12</p>
+      </div>
+
+      <div style="margin-top:2rem">
+        <h2>Recent Request Matches</h2>
+        <div class="alert alert-info">You'll be notified here when a hospital near you needs O⁻ blood.</div>
+        <div class="card" style="margin-bottom:1rem">
+          <p style="color:var(--color-text-muted); font-size:0.85rem">📅 3 days ago · Mulago National Referral</p>
+          <h3>Critical: O⁻ blood needed for surgery</h3>
+          <p>2 units required. You responded: <span class="badge badge-green">Accepted</span></p>
+        </div>
+        <div class="card">
+          <p style="color:var(--color-text-muted); font-size:0.85rem">📅 2 weeks ago · Nsambya Hospital</p>
+          <h3>High priority: O⁻ blood for accident victim</h3>
+          <p>1 unit required. You responded: <span class="badge badge-amber">Unable</span></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff; margin-bottom:1rem"><img src="images/logo.jpeg" alt="Uganda Blood Link logo" class="logo-mark"><span>Uganda Blood Link</span></div>
+          <p>Connecting blood donors, hospitals, and patients across Uganda through fast, reliable technology.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="find-donor.html">Find Donor</a></li><li><a href="donation-info.html">Donation Info</a></li></ul></div>
+        <div class="footer-col"><h4>Account</h4><ul><li><a href="register.html">Register</a></li><li><a href="login.html">Login</a></li><li><a href="profile.html">My Profile</a></li><li><a href="dashboard.html">Admin</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="faqs.html">Help / FAQs</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="documentation.html">Project Docs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Uganda Blood Link · Built by Group 1 · Internet Technology and Web Design (1302 ST)</div>
+    </div>
+  </footer>
+
+</body>
+</html>
